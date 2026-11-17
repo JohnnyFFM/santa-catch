@@ -1,0 +1,366 @@
+{
+ "en": {
+  "m0": [
+   "It is Christmas Eve. Santa is flying through the night, with a sack full of presents.",
+   "nar"
+  ],
+  "m1": [
+   "But look! Here come Captain Plop and his cheeky seagulls.",
+   "nar"
+  ],
+  "m2": [
+   "They think the sack is full of fish!",
+   "nar"
+  ],
+  "m3": [
+   "Hey! Stop that! Those are not fish!",
+   "san"
+  ],
+  "m4": [
+   "Rip! Oh no. The presents are tumbling down, all over the world.",
+   "nar"
+  ],
+  "m5": [
+   "Quick, Santa! Grab your sack and catch them all.",
+   "nar"
+  ],
+  "m6": [
+   "Ho ho ho! Let's go!",
+   "san"
+  ],
+  "m7": [
+   "The very last present is back in the sack. Well done!",
+   "nar"
+  ],
+  "m8": [
+   "And Captain Plop? He was only hungry.",
+   "nar"
+  ],
+  "m9": [
+   "Here you go, Captain. A present for you, too.",
+   "san"
+  ],
+  "m10": [
+   "A big, wrapped fish! Now the seagulls help to pull the sleigh.",
+   "nar"
+  ],
+  "m11": [
+   "And so every child gets a present, just in time.",
+   "nar"
+  ],
+  "m12": [
+   "Ho ho ho! Merry Christmas!",
+   "san"
+  ],
+  "o0": [
+   "Slide your finger to move Santa. Catch the presents in your sack!",
+   "nar"
+  ],
+  "o1": [
+   "Careful! That pigeon needs the toilet. Do not catch the bird poo!",
+   "nar"
+  ],
+  "o2": [
+   "Catch the bubble with the big sack. Then catching is easy!",
+   "nar"
+  ],
+  "o3": [
+   "Into the woods! The magnet pulls the presents right to you.",
+   "nar"
+  ],
+  "o4": [
+   "Golden presents count five times. And the umbrella keeps you clean!",
+   "nar"
+  ],
+  "o5": [
+   "Seagulls! They drop three at once. Watch out!",
+   "nar"
+  ],
+  "o6": [
+   "The town is fast asleep. The clock makes everything slow.",
+   "nar"
+  ],
+  "o7": [
+   "Rudolph wants to help. Catch his red nose and he steers for you!",
+   "nar"
+  ],
+  "o8": [
+   "The crows aim really well. Keep moving, Santa!",
+   "nar"
+  ],
+  "o9": [
+   "Up into the mountains. The wind blows the presents sideways!",
+   "nar"
+  ],
+  "o10": [
+   "Lightning boots make Santa super fast.",
+   "nar"
+  ],
+  "o11": [
+   "So many birds! Remember your umbrella.",
+   "nar"
+  ],
+  "o12": [
+   "Above the clouds! We are nearly there.",
+   "nar"
+  ],
+  "o13": [
+   "Catch lots in a row, and the jingle fever begins!",
+   "nar"
+  ],
+  "o14": [
+   "There is Captain Plop! Catch the last presents and stay clean!",
+   "nar"
+  ],
+  "w0": [
+   "Wonderful! All caught!",
+   "nar"
+  ],
+  "w1": [
+   "Super, Santa!",
+   "nar"
+  ],
+  "w2": [
+   "What a catch!",
+   "nar"
+  ],
+  "w3": [
+   "Hooray! On we go!",
+   "nar"
+  ],
+  "l0": [
+   "Oops, that was a lot of bird poo. Try again!",
+   "nar"
+  ],
+  "p_big": [
+   "Big sack!",
+   "san"
+  ],
+  "p_mag": [
+   "Magnet!",
+   "san"
+  ],
+  "p_umb": [
+   "Umbrella!",
+   "san"
+  ],
+  "p_slow": [
+   "Slow motion!",
+   "san"
+  ],
+  "p_auto": [
+   "Go, Rudolph!",
+   "san"
+  ],
+  "p_x2": [
+   "Double points!",
+   "san"
+  ],
+  "p_fast": [
+   "Turbo boots!",
+   "san"
+  ],
+  "p_fever": [
+   "Jingle fever!",
+   "san"
+  ],
+  "x0": [
+   "Eww!",
+   "san"
+  ],
+  "x1": [
+   "Yuck! Bird poo!",
+   "san"
+  ],
+  "x2": [
+   "Oh no!",
+   "san"
+  ],
+  "t0": [
+   "Ho ho ho! Santa Catch!",
+   "san"
+  ]
+ },
+ "de": {
+  "m0": [
+   "Es ist Heiligabend. Der Weihnachtsmann fliegt durch die Nacht, mit einem Sack voller Geschenke.",
+   "nar"
+  ],
+  "m1": [
+   "Aber schau! Da kommen Käpt'n Klecks und seine frechen Möwen.",
+   "nar"
+  ],
+  "m2": [
+   "Sie glauben, im Sack sind lauter Fische!",
+   "nar"
+  ],
+  "m3": [
+   "Hey! Lasst das! Das sind doch keine Fische!",
+   "san"
+  ],
+  "m4": [
+   "Ratsch! Oh nein. Die Geschenke purzeln hinunter, überall auf die Welt.",
+   "nar"
+  ],
+  "m5": [
+   "Schnell, Weihnachtsmann! Nimm deinen Sack und fang sie alle auf.",
+   "nar"
+  ],
+  "m6": [
+   "Ho ho ho! Los geht's!",
+   "san"
+  ],
+  "m7": [
+   "Das allerletzte Geschenk ist wieder im Sack. Gut gemacht!",
+   "nar"
+  ],
+  "m8": [
+   "Und Käpt'n Klecks? Der hatte nur Hunger.",
+   "nar"
+  ],
+  "m9": [
+   "Hier, Käpt'n. Ein Geschenk auch für dich.",
+   "san"
+  ],
+  "m10": [
+   "Ein großer, eingepackter Fisch! Jetzt helfen die Möwen, den Schlitten zu ziehen.",
+   "nar"
+  ],
+  "m11": [
+   "Und so bekommt jedes Kind sein Geschenk, gerade noch rechtzeitig.",
+   "nar"
+  ],
+  "m12": [
+   "Ho ho ho! Frohe Weihnachten!",
+   "san"
+  ],
+  "o0": [
+   "Wische mit dem Finger, um den Weihnachtsmann zu bewegen. Fang die Geschenke mit dem Sack!",
+   "nar"
+  ],
+  "o1": [
+   "Vorsicht! Die Taube muss mal. Fang bloß nicht die Vogelkacka!",
+   "nar"
+  ],
+  "o2": [
+   "Fang die Blase mit dem Riesensack. Dann ist das Fangen ganz leicht!",
+   "nar"
+  ],
+  "o3": [
+   "Ab in den Wald! Der Magnet zieht die Geschenke direkt zu dir.",
+   "nar"
+  ],
+  "o4": [
+   "Goldene Geschenke zählen fünffach. Und der Regenschirm hält dich sauber!",
+   "nar"
+  ],
+  "o5": [
+   "Möwen! Die lassen gleich drei auf einmal fallen. Pass auf!",
+   "nar"
+  ],
+  "o6": [
+   "Die Stadt schläft tief und fest. Die Uhr macht alles ganz langsam.",
+   "nar"
+  ],
+  "o7": [
+   "Rudolf will helfen. Fang seine rote Nase, dann lenkt er für dich!",
+   "nar"
+  ],
+  "o8": [
+   "Die Krähen zielen richtig gut. Bleib in Bewegung, Weihnachtsmann!",
+   "nar"
+  ],
+  "o9": [
+   "Hinauf in die Berge. Der Wind pustet die Geschenke zur Seite!",
+   "nar"
+  ],
+  "o10": [
+   "Die Blitzstiefel machen den Weihnachtsmann superschnell.",
+   "nar"
+  ],
+  "o11": [
+   "So viele Vögel! Denk an deinen Regenschirm.",
+   "nar"
+  ],
+  "o12": [
+   "Über den Wolken! Wir sind fast da.",
+   "nar"
+  ],
+  "o13": [
+   "Fang ganz viele hintereinander, dann beginnt das Glöckchen-Fieber!",
+   "nar"
+  ],
+  "o14": [
+   "Da ist Käpt'n Klecks! Fang die letzten Geschenke und bleib sauber!",
+   "nar"
+  ],
+  "w0": [
+   "Wunderbar! Alles gefangen!",
+   "nar"
+  ],
+  "w1": [
+   "Super, Weihnachtsmann!",
+   "nar"
+  ],
+  "w2": [
+   "Toll gefangen!",
+   "nar"
+  ],
+  "w3": [
+   "Hurra! Weiter geht's!",
+   "nar"
+  ],
+  "l0": [
+   "Huch, das war aber viel Vogelkacka. Versuch es nochmal!",
+   "nar"
+  ],
+  "p_big": [
+   "Riesensack!",
+   "san"
+  ],
+  "p_mag": [
+   "Magnet!",
+   "san"
+  ],
+  "p_umb": [
+   "Regenschirm!",
+   "san"
+  ],
+  "p_slow": [
+   "Zeitlupe!",
+   "san"
+  ],
+  "p_auto": [
+   "Los, Rudolf!",
+   "san"
+  ],
+  "p_x2": [
+   "Doppelte Punkte!",
+   "san"
+  ],
+  "p_fast": [
+   "Turbostiefel!",
+   "san"
+  ],
+  "p_fever": [
+   "Glöckchen-Fieber!",
+   "san"
+  ],
+  "x0": [
+   "Iiih!",
+   "san"
+  ],
+  "x1": [
+   "Igitt! Vogelkacka!",
+   "san"
+  ],
+  "x2": [
+   "Oh nein!",
+   "san"
+  ],
+  "t0": [
+   "Ho ho ho! Santa Catch!",
+   "san"
+  ]
+ }
+}
