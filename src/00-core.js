@@ -1,5 +1,5 @@
 'use strict';
-const VERSION='0.1.1',BUILT='2026-11-17 10:06 UTC';
+const VERSION='0.1.2',BUILT='2026-12-25 10:31 UTC';
 const $=id=>document.getElementById(id);
 const clamp=(v,a,b)=>v<a?a:v>b?b:v,lerp=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x);};
 const rnd=(a=1,b)=>b===undefined?Math.random()*a:a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0];
@@ -15,7 +15,7 @@ const LANG=(()=>{const q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];
 
 /* ---------- texts ---------- */
 const TXT={
-en:{play:'Play',story:'Story',settings:'Settings',sub:'The Great Present Rescue',pick:'Choose a level',back:'Back',next:'Next level',again:'Play again',map:'Levels',
+en:{hold:'Parents: press and hold for 3 seconds',play:'Play',story:'Story',settings:'Settings',sub:'The Great Present Rescue',pick:'Choose a level',back:'Back',next:'Next level',again:'Play again',map:'Levels',
   paused:'Pause',resume:'Keep playing',restart:'Start over',sound:'Sound',music:'Music',voice:'Voice',lang:'Language',on:'On',off:'Off',skip:'Skip ▶',
   presents:'presents',level:'Level',go:'Go!',ready:'Ready?',hint:'Slide to move Santa',
   win:['Wonderful!','Super, Santa!','What a catch!','Hooray!'],lose:'Oops! Too much bird poo',loseSub:'Try again, you can do it!',
@@ -23,7 +23,7 @@ en:{play:'Play',story:'Story',settings:'Settings',sub:'The Great Present Rescue'
   worlds:['Snowy Village','Whispering Woods','Sleepy Town','Frosty Peaks','Above the Clouds'],
   pw:{big:'Big sack!',mag:'Magnet!',umb:'Umbrella!',slow:'Slow motion!',auto:'Go, Rudolph!',x2:'Double points!',fast:'Turbo boots!'},
   fever:'Jingle Fever!',ew:['Eww!','Yuck!','Oh no!'],boing:'Boing!',end:'The End',endSub:'Merry Christmas!',finale:'Watch the ending',presentsBy:'presents',tap:'Tap to start'},
-de:{play:'Spielen',story:'Geschichte',settings:'Einstellungen',sub:'Die große Geschenke-Rettung',pick:'Wähle ein Level',back:'Zurück',next:'Nächstes Level',again:'Nochmal',map:'Level',
+de:{hold:'Eltern: 3 Sekunden gedrückt halten',play:'Spielen',story:'Geschichte',settings:'Einstellungen',sub:'Die große Geschenke-Rettung',pick:'Wähle ein Level',back:'Zurück',next:'Nächstes Level',again:'Nochmal',map:'Level',
   paused:'Pause',resume:'Weiterspielen',restart:'Neu starten',sound:'Töne',music:'Musik',voice:'Stimme',lang:'Sprache',on:'An',off:'Aus',skip:'Weiter ▶',
   presents:'Geschenke',level:'Level',go:'Los!',ready:'Bereit?',hint:'Wische, um den Weihnachtsmann zu bewegen',
   win:['Wunderbar!','Super, Weihnachtsmann!','Toll gefangen!','Hurra!'],lose:'Huch! Zu viel Vogelkacka',loseSub:'Versuch es nochmal, du schaffst das!',

@@ -8,7 +8,7 @@ function logoInto(el,text){el.innerHTML='';text.split('').forEach((ch,i)=>{const
 
 function toTitle(){
   mode='title';MUS.want='title';startLevel(frontier(),true);show('title');logoInto($('tLogo'),'Santa Catch');
-  $('tSub').textContent=T.sub;$('tPlay').textContent='▶ '+T.play;$('tStory').textContent=T.story;$('tSet').textContent=T.settings;$('tVer').textContent='v'+VERSION+(BUILT?'  ·  '+BUILT:'');
+  $('tSub').textContent=T.sub;$('tPlay').textContent='▶ '+T.play;$('tStory').textContent=T.story;$('tSet').setAttribute('aria-label',T.hold);$('tVer').textContent='v'+VERSION+(BUILT?'  ·  '+BUILT:'');
 }
 function openMap(){
   mode='map';show('map');$('mapH').textContent=T.pick;$('mapBack').textContent=T.back;const g=$('mapGrid');g.innerHTML='';const fr=frontier();
@@ -28,11 +28,10 @@ function showCard(won){
   $('cAgain').className=won?'btn':'btn big';
   VO.say(won?'w'+(Math.random()*4|0):'l0',0);startLevel(lv,true);MUS.want='title';mode='card';
 }
-function pause(on){if(mode!=='play'&&!on)return;if(on){if(mode!=='play'||!G.on||G.ended)return;G.paused=true;mode='pause';show('pause');$('pH').textContent=T.paused;$('pResume').textContent='▶ '+T.resume;$('pRestart').textContent=T.restart;$('pSet').textContent=T.settings;$('pMap').textContent=T.map;$('pVer').textContent='v'+VERSION;if(AC)AC.suspend();}}
+function pause(on){if(mode!=='play'&&!on)return;if(on){if(mode!=='play'||!G.on||G.ended)return;G.paused=true;mode='pause';show('pause');$('pH').textContent=T.paused;$('pResume').textContent='▶ '+T.resume;$('pRestart').textContent=T.restart;$('pMap').textContent=T.map;$('pVer').textContent='v'+VERSION;if(AC)AC.suspend();}}
 function resume(){if(AC)AC.resume();G.paused=false;mode='play';show(null);}
-let setBack='title';
-function openSettings(from){
-  setBack=from;show('settings');$('sH').textContent=T.settings;$('sBack').textContent=T.back;$('sVer').textContent='Santa Catch v'+VERSION+(BUILT?' · '+BUILT:'');const l=$('sList');l.innerHTML='';
+function openSettings(){
+  show('settings');$('sH').textContent=T.settings;$('sBack').textContent=T.back;$('sVer').textContent='Santa Catch v'+VERSION+(BUILT?' · '+BUILT:'');const l=$('sList');l.innerHTML='';
   const row=(label,get,flip)=>{const r=document.createElement('div');r.className='srow';const s=document.createElement('span');s.textContent=label;const b=document.createElement('button');const up=()=>{const v=get();b.textContent=v===true?T.on:v===false?T.off:v;b.className=v===false?'off':'';};b.addEventListener('click',()=>{initAudio();flip();persist();up();sfx('ui');});up();r.append(s,b);l.append(r);};
   row(T.sound,()=>SAVE.sound,()=>{SAVE.sound=!SAVE.sound;});
   row(T.music,()=>SAVE.music,()=>{SAVE.music=!SAVE.music;});
@@ -41,7 +40,10 @@ function openSettings(from){
 }
 $('tPlay').addEventListener('click',()=>{initAudio();sfx('ui');if(frontier()===0&&!(SAVE.stars[0]>0))play(0);else openMap();});
 $('tStory').addEventListener('click',()=>{initAudio();sfx('ui');show(null);mode='movie';MOVIE.play('intro',toTitle);});
-$('tSet').addEventListener('click',()=>{initAudio();sfx('ui');openSettings('title');});
+/* the settings are for parents: only holding the gear for three seconds opens them, a tap does nothing */
+{const b=$('tSet');let t=0;const off=()=>{clearTimeout(t);t=0;b.classList.remove('on');};
+  b.addEventListener('pointerdown',()=>{off();b.classList.add('on');t=setTimeout(()=>{off();if(mode==='title'){sfx('ui');openSettings();}},3000);});
+  for(const e of ['pointerup','pointercancel','pointerleave'])b.addEventListener(e,off);}
 $('mapBack').addEventListener('click',()=>{sfx('ui');toTitle();});
 $('cNext').addEventListener('click',()=>{sfx('ui');VO.stop();if(G.lv===NLV-1){show(null);mode='movie';MOVIE.play('ending',toTitle);}else play(G.lv+1);});
 $('cAgain').addEventListener('click',()=>{sfx('ui');VO.stop();play(G.lv);});
@@ -49,9 +51,8 @@ $('cMap').addEventListener('click',()=>{sfx('ui');VO.stop();openMap();});
 $('hPause').addEventListener('click',e=>{e.stopPropagation();initAudio();pause(true);});
 $('pResume').addEventListener('click',()=>{resume();sfx('ui');});
 $('pRestart').addEventListener('click',()=>{if(AC)AC.resume();sfx('ui');play(G.lv);});
-$('pSet').addEventListener('click',()=>{if(AC)AC.resume();sfx('ui');openSettings('pause');});
 $('pMap').addEventListener('click',()=>{if(AC)AC.resume();sfx('ui');G.paused=false;openMap();startLevel(G.lv,true);MUS.want='title';mode='map';});
-$('sBack').addEventListener('click',()=>{sfx('ui');if(setBack==='pause'){show('pause');if(AC)AC.suspend();}else show('title');});
+$('sBack').addEventListener('click',()=>{sfx('ui');show('title');});
 
 /* ---------- input: Santa follows the finger (or the mouse); arrow keys work too ---------- */
 const aim=x=>{SA.tx=((x/W)*2-1)*VIEW.w/2+VIEW.cx;SA.moved=true;};
